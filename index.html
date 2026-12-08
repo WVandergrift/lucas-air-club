@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f17">
+<title>Lucas’s 10th Birthday · 3D Flyer</title>
+<meta name="description" content="You’re invited to Lucas’s 10th birthday at Urban Air in Springfield. Saturday, January 2, 11 AM – 1 PM. RSVP to Amanda by December 20.">
+<link rel="canonical" href="https://wvandergrift.github.io/lucas-air-club/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="You’re invited to Lucas’s 10th birthday!">
+<meta property="og:description" content="Saturday, January 2, 2027 · 11 AM – 1 PM · Urban Air at Battlefield Mall in Springfield. Open the 3D invite to RSVP and sign the waiver.">
+<meta property="og:url" content="https://wvandergrift.github.io/lucas-air-club/">
+<meta property="og:image" content="https://wvandergrift.github.io/lucas-air-club/assets/invitation.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1199">
+<meta property="og:image:height" content="1312">
+<meta property="og:image:alt" content="Lucas’s original Urban Air birthday party invitation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lucas’s 10th Birthday">
+<meta name="twitter:description" content="Come jump with Lucas at Urban Air in Springfield. Saturday, January 2, 11 AM – 1 PM.">
+<meta name="twitter:image" content="https://wvandergrift.github.io/lucas-air-club/assets/invitation.png">
+<meta name="twitter:image:alt" content="Lucas’s original Urban Air birthday invitation">
+<link rel="icon" href="assets/flyer-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/flyer.css">
+<script src="assets/invite.js" defer></script>
+<script src="assets/flyer.js" defer></script>
+</head>
+<body class="flyer">
+<main class="flyer-wrap">
+<header class="flyer-head"><h1>Lucas <em>turns 10</em></h1>
+<button type="button" class="share" data-share><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></svg>Share invite</button></header>
+<div class="flyer-view" id="flyer-view">
+<div class="flyer-card" id="flyer-card">
+<img id="original" src="assets/invitation.png" width="1199" height="1312" fetchpriority="high" draggable="false" alt="Lucas’s 10th birthday at Urban Air Adventure Park. Saturday, January 2, 2027, 11 AM to 1 PM. RSVP to Amanda at 417-838-2203 by December 20. Please complete the party waiver.">
+<div id="planes" aria-hidden="true"></div><div class="shine" aria-hidden="true"></div>
+<a class="spot rsvp-spot" href="sms:+14178382203" aria-label="Text Amanda at 417-838-2203 to RSVP by December 20"></a>
+<a class="spot waiver-spot" href="https://booking.urbanairparks.com/waiver?confirmation=1546443-meoekflg" target="_blank" rel="noreferrer" aria-label="Complete the Urban Air party waiver"></a>
+</div></div>
+<div class="motion-controls" hidden><span id="motion-hint">Drag to explore in 3D</span><button type="button" id="tilt" aria-pressed="false" hidden>Enable phone tilt</button></div>
+<div class="guest-links"><a href="sms:+14178382203">Text Amanda</a><a href="https://booking.urbanairparks.com/waiver?confirmation=1546443-meoekflg" target="_blank" rel="noreferrer">Party waiver</a><a href="assets/lucas-birthday.ics" download>Add to calendar</a></div>
+<a class="flyer-location" href="https://www.google.com/maps/dir/?api=1&amp;destination=Urban+Air+Adventure+Park%2C+2825+South+Glenstone+Avenue%2C+Springfield%2C+MO+65804" target="_blank" rel="noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Battlefield Mall · Springfield, MO</a>
+</main><div class="toast" role="status" id="notice"></div>
+<dialog id="share-dialog"><form method="dialog"><h2>Share this invite</h2><label for="share-url">Copy this link</label><input id="share-url" type="url" readonly><button class="action" type="submit">Done</button></form></dialog>
+</body></html>
