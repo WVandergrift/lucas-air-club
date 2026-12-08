@@ -1,0 +1,23 @@
+.moon{--bg:#100e21;--ink:#f8f3ff;--line:#59516d;--action:#ded0fe;--action-ink:#221832;--focus:#e9ff99;color-scheme:dark}
+.moon .mast{background:#121024}.moon .wordmark{font:400 1.8rem/1 Instrument,Georgia,serif;letter-spacing:-.02em}
+.orbit-icon{position:relative;width:28px;height:28px;border:1.5px solid #cfc1e6;border-radius:50%;display:block}.orbit-icon:before{content:"";position:absolute;inset:8px -7px;border:1.5px solid #cfc1e6;border-radius:50%;transform:rotate(-30deg)}
+.cosmos{overflow:hidden;background:radial-gradient(ellipse at 70% 56%,#28204c,transparent 72%)}
+.moon-stage{isolation:isolate;position:relative;min-height:min(710px,54vw);display:flex;align-items:center;padding-block:3.4rem 3rem}
+.moon-poster{z-index:-1;position:absolute;inset:0 -6% 0 34%;overflow:hidden;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 20%,#000 84%,transparent)}
+.moon-poster img{height:100%;width:100%;display:block;object-fit:cover;object-position:center 52%}
+.moon-poster:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#100e2122,transparent 17%,transparent 83%,#100e21)}
+.moon-intro{max-width:49%}.moon .kicker{color:#d6c7ff;letter-spacing:.14em;display:flex;align-items:center;gap:.6rem}.tiny-star{font:1.6rem Georgia}
+.moon h1{font:400 clamp(5.5rem,8.3vw,8.1rem)/.78 Instrument,Georgia,serif;letter-spacing:-.055em;margin:.95rem 0 1.45rem}
+.moon h1 em{color:#d4bdf9}
+.moon-lead{font-size:clamp(1.05rem,1.6vw,1.25rem);max-width:29rem}
+.moon-date{font-size:.87rem;margin:1rem 0 1.2rem}.moon-date span{color:#c5a6ff;margin:0 .2rem}
+.moon .rsvp{border-radius:100px}.moon .reply p{color:#ded4f0}
+.wish-button{position:absolute;right:6%;bottom:5%;display:flex;align-items:center;gap:.48rem;border:1px solid #c8b5e2;border-radius:100px;background:#201635dd;color:#fff6ff;padding:.55rem 1rem;min-height:42px;font-size:.88rem}
+.wish-sky{position:absolute;inset:0;z-index:1}.wish-sky i{position:absolute;top:var(--y);left:var(--x);width:4px;height:4px;border-radius:50%;background:white;box-shadow:0 0 9px #eab8ff;animation:shoot 1.65s var(--delay) both}
+.wish-sky i:after{content:"";position:absolute;top:1px;right:0;width:65px;height:2px;background:linear-gradient(to right,transparent,white);transform-origin:right;transform:rotate(32deg)}
+@keyframes shoot{0%{opacity:0;translate:-35px -30px}20%{opacity:1}100%{opacity:0;translate:100px 72px}}
+.moon .details{position:relative;border-top:1px solid #6d6088;padding-top:2.3rem}
+.moon .details h2{font:400 clamp(2.7rem,4vw,4rem)/1 Instrument,Georgia,serif;letter-spacing:-.03em}
+.moon .tag{color:#cab4ed}
+@media(max-width:800px){.moon-stage{min-height:500px}.moon h1{font-size:5.5rem}.moon-poster{left:31%}}
+@media(max-width:600px){.moon-stage{display:grid;grid-template-columns:1fr;width:100%;padding:0;min-height:unset}.moon-intro{max-width:none;padding:1.5rem 1.3rem 1.6rem;position:relative;grid-row:1}.moon-poster{position:relative;inset:auto;grid-row:2;height:auto;aspect-ratio:1.25;mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 93%,transparent);margin:-.45rem 0 0;z-index:0}.moon-poster img{object-position:50% 35%}.moon h1{font-size:clamp(4.2rem,13vw,5.8rem);line-height:.9;max-width:9ch;margin:.65rem 0 .85rem}.moon h1 br{display:none}.moon h1 br:after{content:" "}.moon h1 em:before,.moon h1 em:after{content:" "}.moon-intro .kicker{font-size:.75rem}.moon-date{font-size:.79rem;margin:.8rem 0 1rem}.wish-button{right:1.2rem;bottom:1.5rem}.moon .wordmark{font-size:1.5rem}.moon .details{margin-top:.6rem}}
